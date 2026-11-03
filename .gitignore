@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data
+data/*
+!data/README.md
+
+# Generated results
+results/*
+!results/.gitkeep
+
+# Environment variables and secrets
+.env
+
+# System files
+.DS_Store
